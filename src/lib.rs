@@ -58,6 +58,10 @@ impl Source for ContractSource {
         };
         Ok(Box::new(binding))
     }
+
+    fn holds_whole(&self) -> Option<&'static str> {
+        None
+    }
 }
 
 /// What a name asks of the binding, decided when compiled.
