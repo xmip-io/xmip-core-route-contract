@@ -3,7 +3,7 @@ name = "xmip-core-route-contract"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-route-contract"
+repository = "https://github.com/xmip-io/xmip-core-route-contract"
 description = "Contract route technology: `contract:name` reads the contract the first section is bound to, `contract:section:<n>` a numbered section's, `contract:type` the type the Message announces. A xmip-core-route technology."
 publish.workspace = true
 
